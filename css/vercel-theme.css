@@ -16,7 +16,7 @@ nav a:hover,nav a.active,.mkron-header a:hover{color:#fff!important}
 .secondary,.service-link,.back-link{color:#f4f4f4!important}
 .secondary,.dropzone,.upload-panel,.summary-card,.chat-panel,.ai-card,.card,.contact-card,.creator-card,.game-card,.mkron-sidebar,.mkron-chat,.form-card{background:#080808!important;border-color:#292929!important;box-shadow:none!important}
 .ai-card.featured,.gameforge-card{background:#080808!important;border-color:#343434!important}
-.services,.ai-services,.ai-future,.contact-section,.about-section,.creator-section,.games-section{background-color:rgba(0,0,0,.64)!important}
+.services,.ai-services,.ai-future,.contact-section,.about-section,.creator-section,.games-section{background:rgba(0,0,0,.62)!important}
 .hero-overlay{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.12))!important}
 .hero-bg{filter:grayscale(1)!important}
 .ai-content h1 span,.review-wrap h1 span,.hero-left h1 span,.about-hero h1 span,.contact-hero h1 span{color:#d5d5d5!important}
