@@ -1,0 +1,24 @@
+/* MK LABS monochrome theme inspired by the supplied reference. */
+:root{color-scheme:dark;--theme-black:#000;--theme-panel:#080808;--theme-border:#292929;--theme-white:#f5f5f5;--theme-muted:#a1a1a1;--theme-accent:#fff}
+html{scroll-behavior:smooth;background:#000}
+body,body.mkron-page{background:#000!important;color:var(--theme-white)!important}
+body::before{opacity:.035!important}
+header,.mkron-header{background:rgba(0,0,0,.9)!important;border-color:#222!important;backdrop-filter:blur(16px)}
+nav a,.mkron-header a{color:#eee!important}
+nav a:hover,nav a.active,.mkron-header a:hover{color:#fff!important}
+.logo span,.ai-label,.eyebrow,.small-title,.service-status,.about-label,.contact-hero .eyebrow,.creator-label{color:#d4d4d4!important}
+.btn-nav,.primary,.action-button,.welcome-ok,.new-chat-btn{background:#f2f2f2!important;color:#090909!important;border:1px solid #f2f2f2!important;box-shadow:none!important}
+.secondary,.service-link,.back-link{color:#f4f4f4!important}
+.secondary,.dropzone,.upload-panel,.summary-card,.chat-panel,.ai-card,.card,.contact-card,.creator-card,.game-card,.mkron-sidebar,.mkron-chat,.form-card{background:#080808!important;border-color:#292929!important;box-shadow:none!important}
+.ai-card.featured,.gameforge-card{background:#080808!important;border-color:#343434!important}
+.services,.ai-services,.ai-future,.contact-section,.about-section,.creator-section,.games-section{background-color:#000!important}
+.hero-overlay{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.12))!important}
+.hero-bg{filter:grayscale(1)!important}
+.ai-content h1 span,.review-wrap h1 span,.hero-left h1 span,.about-hero h1 span,.contact-hero h1 span{color:#d5d5d5!important}
+.service-icon,.card-icon,.welcome-icon{background:#171717!important;border:1px solid #3a3a3a!important;color:#fff!important}
+input,textarea,select,#question{background:#080808!important;color:#f5f5f5!important;border-color:#383838!important}
+input::placeholder,textarea::placeholder{color:#858585!important}
+.welcome-popup-content{background:rgba(0,0,0,.72)!important;border-color:#353535!important;box-shadow:none!important}
+.welcome-ok:hover,.btn-nav:hover,.primary:hover,.action-button:hover{background:#fff!important}
+footer{background:#000!important;border-color:#222!important}
+@media(max-width:768px){nav ul{background:rgba(0,0,0,.98)!important;border-color:#292929!important}}
