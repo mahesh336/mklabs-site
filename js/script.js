@@ -37,8 +37,25 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     const popup = document.getElementById("welcomePopup");
-    const closeButton = document.getElementById("closeWelcomePopup");
     const okButton = document.getElementById("welcomeOkButton");
+    const menuToggle = document.getElementById("menuToggle");
+    const mainMenu = document.getElementById("mainMenu");
+
+    if (menuToggle && mainMenu) {
+        menuToggle.addEventListener("click", function () {
+            const isOpen = mainMenu.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+            menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        mainMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                mainMenu.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+            });
+        });
+    }
 
     if (!popup) return;
 
@@ -52,22 +69,11 @@ document.addEventListener("DOMContentLoaded", function () {
     }, 500);
 
 
-    // Automatically hide after 5 seconds
-
-    const hidePopup = setTimeout(function () {
-
-        popup.classList.remove("show");
-
-    }, 5500);
-
-
-    // Allow visitor to close it manually
-
-    [closeButton, okButton].filter(Boolean).forEach(function (button) {
-        button.addEventListener("click", function () {
+    // The OK button is the only control that dismisses the popup.
+    if (okButton) {
+        okButton.addEventListener("click", function () {
             popup.classList.remove("show");
-            clearTimeout(hidePopup);
         });
-    });
+    }
 
 });
