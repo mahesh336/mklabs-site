@@ -5,13 +5,13 @@ body,body.mkron-page{background:transparent!important;color:var(--theme-white)!i
 .scroll-background{position:fixed;inset:0;z-index:0;pointer-events:none;background:#000 url('../assets/images/scroll-background.png') center bottom/cover no-repeat;filter:brightness(2.6);opacity:1;transition:opacity .8s ease;}
 body.homepage .scroll-background{opacity:0}
 body.homepage.has-scrolled .scroll-background{opacity:1}
-body.homepage.has-scrolled{background:#000 url('../assets/images/scroll-background.png') center bottom/cover fixed no-repeat!important}
+body.homepage.has-scrolled{background:transparent!important}
 body>header{position:fixed;z-index:1000}
 body>section,body>main,body>footer{position:relative;z-index:1}
 .welcome-popup,.dev-popup{z-index:9999}
 body::before{opacity:.035!important}
 /* Render the supplied MK mark as the actual page backdrop on inner pages. */
-body:not(.homepage)::before,body.homepage.has-scrolled::before{inset:0;width:100%;height:100vh;z-index:0;opacity:1!important;background:#000 url('../assets/images/scroll-background.png') center 20%/cover no-repeat!important;filter:brightness(3.4)}
+body:not(.homepage)::before,body.homepage.has-scrolled::before{inset:0;width:100%;height:100vh;z-index:0;opacity:.28!important;background:#000 url('../assets/images/scroll-background.png') center 20%/cover no-repeat!important;filter:brightness(2)}
 body:not(.homepage){background:transparent!important}
 body:not(.homepage)>header{position:fixed;z-index:1000}
 body:not(.homepage)>section,body:not(.homepage)>main,body:not(.homepage)>footer{position:relative;z-index:1}
