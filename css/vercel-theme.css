@@ -18,6 +18,9 @@ body:not(.homepage)>section,body:not(.homepage)>main,body:not(.homepage)>footer{
 .scroll-background{display:none!important}
 header,.mkron-header{background:rgba(0,0,0,.3)!important;border-color:rgba(255,255,255,.12)!important;backdrop-filter:blur(12px)}
 nav a,.mkron-header a{color:#eee!important}
+.logo-image{display:flex;align-items:center}
+.site-header-logo{display:block;width:84px;height:58px;object-fit:contain}
+.mkron-logo .site-header-logo{width:68px;height:54px}
 nav a:hover,nav a.active,.mkron-header a:hover{color:#fff!important}
 .logo span,.ai-label,.eyebrow,.small-title,.service-status,.about-label,.contact-hero .eyebrow,.creator-label{color:#d4d4d4!important}
 .btn-nav,.primary,.action-button,.welcome-ok,.new-chat-btn{background:#f2f2f2!important;color:#090909!important;border:1px solid #f2f2f2!important;box-shadow:none!important}
@@ -46,6 +49,8 @@ footer{background:rgba(0,0,0,.3)!important;border-color:rgba(255,255,255,.12)!im
 @media(max-width:768px){nav ul{background:rgba(0,0,0,.98)!important;border-color:#292929!important}}
 @media(max-width:700px){.site-footer-grid{width:calc(100% - 40px);padding:58px 0;grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 24px}.site-footer-bottom{padding:20px;gap:18px;flex-wrap:wrap}}
 @media(max-width:768px){
+  .site-header-logo{width:66px;height:48px}
+  .mkron-logo .site-header-logo{width:60px;height:46px}
   body:not(.homepage)::before,body.homepage.has-scrolled::before{
     background-size:100% auto!important;
     background-position:center center!important;
