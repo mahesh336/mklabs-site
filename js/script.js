@@ -36,6 +36,16 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
+    const hero = document.querySelector(".hero");
+    if (hero && document.querySelector(".scroll-background")) {
+        const updateScrollBackground = function () {
+            const heroBottom = hero.getBoundingClientRect().bottom;
+            document.body.classList.toggle("has-scrolled", heroBottom <= 80);
+        };
+        window.addEventListener("scroll", updateScrollBackground, { passive: true });
+        updateScrollBackground();
+    }
+
     const popup = document.getElementById("welcomePopup");
     const okButton = document.getElementById("welcomeOkButton");
     const menuToggle = document.getElementById("menuToggle");
