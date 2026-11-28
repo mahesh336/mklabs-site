@@ -25,16 +25,19 @@
 
 <nav>
 
-<div class="logo">
+<a class="logo" href="#home">
 MK <span>LABS</span>
-</div>
+</a>
 
-<ul>
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainMenu">
+    <span></span><span></span><span></span>
+</button>
+
+<ul id="mainMenu">
 
 <li><a href="#home">Home</a></li>
 <li><a href="#services">Services</a></li>
 <li><a href="pages/ai.html">AI</a></li>
-<li><a href="pages/folder-review.html">Folder Review</a></li>
 <li><a href="#games">Games</a></li>
 <li><a href="#projects">Projects</a></li>
 <li><a href="pages/about.html">About</a></li>
@@ -290,10 +293,6 @@ and Digital Innovation.
 <div id="welcomePopup" class="welcome-popup">
 
     <div class="welcome-popup-content">
-
-        <button id="closeWelcomePopup" class="welcome-close">
-            &times;
-        </button>
 
         <h2><span class="welcome-icon">✦</span> We're Building Something New</h2>
 
