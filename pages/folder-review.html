@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Folder Review AI | MK LABS</title>
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/folder-review.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header><nav><a class="logo" href="../index.html">MK <span>LABS</span></a><ul><li><a href="../index.html">Home</a></li><li><a href="ai.html">AI</a></li><li><a href="mkron.html">MKRON</a></li></ul><a href="ai.html" class="btn-nav">Back to AI</a></nav></header>
+<main class="review-wrap"><p class="eyebrow">MK LABS / DOCUMENT INTELLIGENCE</p><h1>Understand your <span>files.</span></h1><p class="intro">Choose a folder or select multiple documents. MK LABS will summarize what’s inside and answer questions using those files.</p>
+<section class="upload-panel" aria-labelledby="upload-title"><h2 id="upload-title">Start a folder review</h2><p>Supported formats: PDF, DOCX, TXT, and Markdown. Up to 20 files, 10 MB each.</p><label class="dropzone" id="dropzone"><input id="files" type="file" multiple webkitdirectory accept=".pdf,.docx,.txt,.md"><span class="folder-icon">📂</span><strong>Choose a folder or files</strong><span>or drag and drop them here</span></label><div id="file-list" class="file-list" aria-live="polite"></div><button id="review-button" class="action-button" disabled>Review files</button><p id="status" class="status" role="status"></p></section>
+<section id="results" class="results" hidden><div class="summary-card"><p class="eyebrow">FOLDER OVERVIEW</p><h2>Your review</h2><div id="summary" class="answer"></div><div id="sources" class="sources"></div></div><section class="chat-panel"><h2>Ask about these files</h2><div id="chat" class="chat" aria-live="polite"></div><form id="question-form"><label class="sr-only" for="question">Your question</label><input id="question" maxlength="1000" placeholder="Ask a question about the uploaded files…" required><button class="action-button">Ask</button></form></section></section>
+<p class="privacy-note">Files are processed in memory for this review and are not saved by the demo backend. Avoid uploading sensitive information.</p>
+</main><script src="../js/folder-review.js"></script></body></html>
