@@ -36,11 +36,14 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    const hero = document.querySelector(".hero");
-    if (hero && document.querySelector(".scroll-background")) {
+    const homeHero = document.querySelector(".hero");
+    if (document.querySelector(".scroll-background")) {
+        if (!homeHero) document.body.classList.add("has-scrolled");
         const updateScrollBackground = function () {
-            const heroBottom = hero.getBoundingClientRect().bottom;
-            document.body.classList.toggle("has-scrolled", heroBottom <= 80);
+            const pastIntro = homeHero
+                ? homeHero.getBoundingClientRect().bottom <= 80
+                : true;
+            document.body.classList.toggle("has-scrolled", pastIntro);
         };
         window.addEventListener("scroll", updateScrollBackground, { passive: true });
         updateScrollBackground();
