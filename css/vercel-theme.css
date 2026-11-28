@@ -10,6 +10,12 @@ body>header{position:fixed;z-index:1000}
 body>section,body>main,body>footer{position:relative;z-index:1}
 .welcome-popup,.dev-popup{z-index:9999}
 body::before{opacity:.035!important}
+/* Render the supplied MK mark as the actual page backdrop on inner pages. */
+body:not(.homepage)::before,body.homepage.has-scrolled::before{inset:0;width:100%;height:100vh;z-index:0;opacity:1!important;background:#000 url('../assets/images/scroll-background.png') center 68%/cover no-repeat!important;filter:brightness(3.4)}
+body:not(.homepage){background:transparent!important}
+body:not(.homepage)>header{position:fixed;z-index:1000}
+body:not(.homepage)>section,body:not(.homepage)>main,body:not(.homepage)>footer{position:relative;z-index:1}
+.scroll-background{display:none!important}
 header,.mkron-header{background:rgba(0,0,0,.9)!important;border-color:#222!important;backdrop-filter:blur(16px)}
 nav a,.mkron-header a{color:#eee!important}
 nav a:hover,nav a.active,.mkron-header a:hover{color:#fff!important}
