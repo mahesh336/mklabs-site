@@ -38,6 +38,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const popup = document.getElementById("welcomePopup");
     const closeButton = document.getElementById("closeWelcomePopup");
+    const okButton = document.getElementById("welcomeOkButton");
 
     if (!popup) return;
 
@@ -62,16 +63,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Allow visitor to close it manually
 
-    if (closeButton) {
-
-        closeButton.addEventListener("click", function () {
-
+    [closeButton, okButton].filter(Boolean).forEach(function (button) {
+        button.addEventListener("click", function () {
             popup.classList.remove("show");
-
             clearTimeout(hidePopup);
-
         });
-
-    }
+    });
 
 });
