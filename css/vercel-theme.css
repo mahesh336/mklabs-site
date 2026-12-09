@@ -32,7 +32,8 @@ nav a:hover,nav a.active,.mkron-header a:hover{color:#fff!important}
 .hero-overlay{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.12))!important}
 .hero-bg{filter:grayscale(1)!important}
 .ai-content h1 span,.review-wrap h1 span,.hero-left h1 span,.about-hero h1 span,.contact-hero h1 span{color:#d5d5d5!important}
-.service-icon,.card-icon,.welcome-icon{background:#171717!important;border:1px solid #3a3a3a!important;color:#fff!important}
+.service-icon,.welcome-icon{background:#171717!important;border:1px solid #3a3a3a!important;color:#fff!important}
+body.homepage .card-icon{background:transparent!important;border:0!important;box-shadow:none!important}
 input,textarea,select,#question{background:#080808!important;color:#f5f5f5!important;border-color:#383838!important}
 input::placeholder,textarea::placeholder{color:#858585!important}
 .welcome-popup-content{background:rgba(0,0,0,.72)!important;border-color:#353535!important;box-shadow:none!important}
